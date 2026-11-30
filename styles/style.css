@@ -1,1 +1,223 @@
-/* место для вашего кода */
+.header {
+  display: grid;
+  grid-template-columns: 1fr 148px 1fr;
+  align-items: center;
+  padding: 92px 50px 96px;
+}
+.header__menu-list {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: circle;
+  font-size: 18px;
+}
+.header__menu-item_active {
+  list-style: none;
+}
+.header__link_active,
+.footer__menu-link_active {
+  text-decoration: none;
+}
+.header__logo {
+  display: block;
+  width: 148px;
+}
+.address {
+  max-width: 240px;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 1.35;
+}
+.header__address {
+  justify-self: end;
+}
+.cover {
+  position: relative;
+  min-height: 757px;
+  padding: 165px 50px 50px;
+  color: white;
+  background: url("../images/cover.jpg") center / cover no-repeat;
+}
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0 0 0 / 60%);
+}
+.cover__title,
+.no-letter-spacing {
+  letter-spacing: normal;
+}
+
+.cover__description {
+  position: relative;
+  z-index: 1;
+}
+.cover__title {
+  font-size: 100px;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+.aligned-text {
+  display: block;
+}
+.aligned-text_center {
+  margin-top: 20px;
+  text-align: center;
+}
+.aligned-text_right {
+  margin-top: 20px;
+  text-align: right;
+}
+.letter-spacing-extended {
+  letter-spacing: 0.6em;
+}
+.no-letter-spacing {
+  letter-spacing: normal;
+}
+
+.cover__description {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 78px;
+  margin-top: 106px;
+}
+.cover__description-text {
+  font-size: 22px;
+  line-height: 1.27;
+  text-transform: uppercase;
+  word-spacing: 18px;
+}
+.bet-button {
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  border: 1px solid currentColor;
+  padding: 12px 32px;
+  font-size: 22px;
+  line-height: 1.18;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.lots {
+  margin: 180px 24px 0;
+}
+.lots__heading {
+  margin: 0 0 27px 40px;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+.lots__card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  list-style: none;
+}
+.lots__card-list-item {
+  width: 334px;
+  min-height: 563px;
+  flex-grow: 1;
+}
+.card-link {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+}
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 563px;
+  height: 100%;
+  padding: 48px 40px;
+  color: white;
+  background-position: center;
+  background-size: cover;
+}
+.card_type_film {
+  background-image: url("../images/card-lot-01.jpg");
+}
+.card_type_book {
+  background-image: url("../images/card-lot-02.jpg");
+}
+.card_type_picture {
+  background-image: url("../images/card-lot-03.jpg");
+}
+.card__title,
+.card__text {
+  position: relative;
+  z-index: 1;
+}
+.card__title {
+  font-size: 22px;
+  line-height: 1.2;
+  text-decoration: underline;
+  text-transform: uppercase;
+}
+.card__text {
+  font-size: 20px;
+  line-height: 1.2;
+}
+.lots__look-more-link {
+  display: inline-block;
+  margin: 30px 0 0 40px;
+  font-size: 20px;
+}
+.about {
+  display: grid;
+  grid-template-columns: 334px 1fr;
+  gap: 25px;
+  margin: 180px 24px 0;
+}
+.about__logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 240px;
+  height: 240px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: black;
+}
+.about__logo-image {
+  width: 148px;
+}
+.about__title {
+  margin: 100px 0 100px;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+.about__text {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+.footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 180px 50px 88px;
+}
+.footer__menu {
+  justify-self: center;
+  text-align: center;
+  font-size: 18px;
+}
+.footer__menu-list,
+.footer__social-list {
+  list-style: none;
+}
+.footer__social-list {
+  display: flex;
+  justify-content: end;
+  gap: 48px;
+}
+.footer__social-list img {
+  display: block;
+  width: 48px;
+}
